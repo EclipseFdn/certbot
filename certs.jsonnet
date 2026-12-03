@@ -160,5 +160,9 @@
       "otterdog.eclipsecontent.org",
       "*.otterdog.eclipsecontent.org",
     ],
+    "advisoryhub.eclipsecontent.org": [
+      "advisoryhub.eclipsecontent.org",
+      "*.advisoryhub.eclipsecontent.org",
+    ],
   },
 }
